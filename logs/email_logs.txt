@@ -1,0 +1,7 @@
+# Email Logs - Sistema de Cotizaciones
+
+Este archivo registra todos los envíos de correo electrónico del sistema.
+
+2025-11-26 04:21:04 - SUCCESS - To: umsa.informa@umsasi.com - Subject: Prueba de Conexión SMTP - Sistema de Cotizaciones
+2025-11-26 04:25:31 - SUCCESS - To: novosrpf@gmail.com - Subject: Cotización #58 - Sistema UMSA
+2025-11-26 04:33:33 - SUCCESS - To: novosrpf@gmail.com - Subject: Cotización #58 - Sistema UMSA
